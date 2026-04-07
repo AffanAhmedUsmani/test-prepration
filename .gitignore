@@ -1,0 +1,5 @@
+.venv
+__pycache__/
+*.pyc
+interview_prep/
+ARCHITECTURE_STEP1.md

@@ -1,0 +1,51 @@
+Dear Affan,
+
+Congratulations on progressing to the second stage of the hiring process.
+
+As the next step, we invite you to complete a hands-on technical challenge on-site, scheduled for April 7, 2026, at 10:30 am onwards. This exercise evaluates your practical Python skills, ability to interface with hardware and your approach to building a small but robust supervisory application.
+
+What the Challenge Will Cover
+You will build a small Python application that communicates with a temperature controller over Modbus RTU. The application will involve:
+
+Reading and writing data from the device
+
+Building a simple graphical interface (concurrent polling)
+
+Adding structured logging for traceability
+
+Write pytest test cases to validate core behaviors
+
+The goal is not perfection, but to demonstrate structured thinking, reliability, and clean engineering practices.
+
+Time Expectation
+Approximately 60–90 minutes. A partially complete but well-structured solution is absolutely acceptable.
+
+What to Bring
+Please bring your laptop ready for Python development, including:
+
+Your preferred IDE/editor
+
+Ability to create virtual environments
+
+Ability to install packages via pip
+
+The hardware setup will be prepared and ready on-site. 
+
+Upon arrival, please proceed to the second floor and ask for the Leapware office.
+
+The office location is as follows: 
+https://maps.app.goo.gl/N4UgsT2duMStFRJ96
+
+If you have any questions before the session, feel free to reach out.
+
+We look forward to meeting you and seeing your approach.
+
+Best Regards 
+Vernissa Wali
+Talent Acquisition Specialist
+
+Better Devices GmbH
+
+Ohlauer Str. 43, 10999 Berlin
+
+Amtsgericht Charlottenburg, HRB 255002 B
